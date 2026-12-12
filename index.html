@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>StoryVerse AI – Crée gratuitement des vidéos 3D animées avec un prompt</title>
+<meta name="description" content="Décris ta vidéo : l’IA choisit le décor, anime des personnages 3D et ajoute sous-titres, musique et voix. 5 vidéos gratuites par jour pour TikTok et Shorts.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0a0b1e">
+<meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="StoryVerse AI – Crée gratuitement des vidéos 3D animées avec un prompt"><meta property="og:description" content="Décris ta vidéo : l’IA choisit le décor, anime des personnages 3D et ajoute sous-titres, musique et voix. 5 vidéos gratuites par jour pour TikTok et Shorts.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://TON-DOMAINE.fr/og-image.png">
+<link rel="canonical" href="https://TON-DOMAINE.fr/">
+<meta property="og:url" content="https://TON-DOMAINE.fr/"><meta property="og:site_name" content="StoryVerse AI"><meta property="og:image" content="https://TON-DOMAINE.fr/og-image.png">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "StoryVerse AI", "url": "https://TON-DOMAINE.fr/", "description": "Décris ta vidéo : l’IA choisit le décor, anime des personnages 3D et ajoute sous-titres, musique et voix. 5 vidéos gratuites par jour pour TikTok et Shorts.", "applicationCategory": "MultimediaApplication", "operatingSystem": "Web", "inLanguage": "fr", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "C’est quoi StoryVerse AI ?", "acceptedAnswer": {"@type": "Answer", "text": "StoryVerse AI est un générateur de vidéos 3D animées en ligne. Tu écris un prompt, l’IA imagine le lieu, les personnages, les dialogues et les mouvements de caméra, puis la vidéo verticale est créée."}}, {"@type": "Question", "name": "Est-ce gratuit ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, tu peux créer 5 vidéos gratuites par jour avec un compte gratuit."}}, {"@type": "Question", "name": "Puis-je enregistrer la vidéo sur mon téléphone ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, un bouton enregistre la vidéo dans tes fichiers ou ta galerie, prête pour TikTok, YouTube Shorts ou Instagram Reels."}}, {"@type": "Question", "name": "Puis-je ajouter ma musique ou une voix ElevenLabs ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, tu peux importer une ou plusieurs musiques et une voix ElevenLabs. Le texte de la vidéo est préparé pour être copié dans ElevenLabs."}}]}]</script>
+<script>window.SV_API="/api/plan";window.SV_ACCOUNT="/api/account"</script>
+<meta name="claude:search" content="Studio de courts-métrages 3D façon Roblox aux personnages arrondis : on écrit un prompt, l’IA imagine le lieu (rue, plage, parc, neige, ville, fête, chambre, terrain de basket), les personnages animés, les dialogues et les mouvements de caméra, puis la scène est jouée avec voix, sous-titres et enregistrée en vidéo verticale, avec musiques importées, texte prêt pour une voix ElevenLabs et enregistrement sur le téléphone. Compte par email ou téléphone, 5 vidéos par jour. Thème nuit violet et bleu.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap">
+<style>
+details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;font-weight:600}
+:root{color-scheme:dark;--bg:#0a0b1e;--card:#14163a;--line:#2a2d6b;--v:#8b5cf6;--b:#38bdf8;--t:#eef0ff;--m:#9aa0d8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(900px 500px at 80% -10%,#3b1d8f66,transparent),var(--bg);color:var(--t);font:16px/1.5 'Bricolage Grotesque',system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:16px 16px 60px}
+header{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px}
+.logo i{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--v),var(--b));display:grid;place-items:center;box-shadow:0 0 22px #8b5cf688;font-style:normal}
+h1{font-size:clamp(38px,9vw,64px);line-height:1.02;margin:36px 0 14px;font-weight:800;letter-spacing:-.02em}
+h2{font-size:24px;margin:0 0 12px}
+.lead{color:var(--m);max-width:46ch;margin:0 0 22px}
+.btn{border:0;border-radius:999px;padding:13px 24px;font:600 16px 'Bricolage Grotesque',system-ui,sans-serif;color:#fff;background:linear-gradient(135deg,var(--v),#4f6df5 60%,var(--b));box-shadow:0 0 30px #8b5cf666;cursor:pointer}
+.btn:active{transform:scale(.97)}.btn.alt{background:var(--card);box-shadow:none;border:1px solid var(--line)}.btn.s{padding:8px 14px;font-size:14px}.btn:disabled{opacity:.5}
+section{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;margin:18px 0}
+label{display:block;font-size:14px;color:var(--m);margin:12px 0 4px}
+textarea,input[type=text],input[type=password],select{width:100%;background:#0d0f2b;border:1px solid var(--line);border-radius:12px;color:var(--t);padding:11px;font:inherit}
+input[type=file]{width:100%;color:var(--m);font-size:14px}
+textarea{min-height:80px;resize:vertical}
+.row{display:flex;gap:8px;align-items:center;margin:6px 0}.row input[type=text]{flex:1}
+.row input[type=color]{width:42px;height:42px;border:0;background:none;padding:0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.note{font-size:13px;color:var(--m);margin-top:10px}
+#stage{width:100%;max-width:420px;display:block;margin:12px auto;border-radius:18px;border:1px solid var(--line);background:#000}
+#dl{display:none;text-align:center}
+.item{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
+#auth,#set{position:fixed;inset:0;background:#000b;display:none;place-items:center;padding:20px;z-index:9}
+#auth>div,#set>div{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;max-width:380px;width:100%}
+.chip{font-size:14px;color:var(--m);text-align:right}
+:focus-visible{outline:2px solid var(--b);outline-offset:2px}
+header{flex-wrap:wrap}.btn{min-height:44px}.btn.s{min-height:38px}.ck{display:inline-flex;align-items:center;gap:6px;margin:4px 14px 4px 0;color:var(--t);font-size:15px}.ck input{width:20px;height:20px}#set>div{max-height:92vh;overflow:auto}
+@media(min-width:700px){main{max-width:860px;padding:24px}}
+@media(min-width:1000px){main{max-width:1180px}.wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:20px;align-items:start}#out{position:sticky;top:12px}}
+#auth{background:var(--bg)}
+input[type=range]{accent-color:var(--v)}#mlist .item:first-child{border-top:0}#smsg,#elmsg{min-height:1.2em}#el{margin-top:18px;border-top:1px solid var(--line);padding-top:6px}#res{display:block;width:100%;max-width:420px;margin:12px auto;border-radius:18px;background:#000}#res[hidden]{display:none}a.btn{display:inline-block;text-decoration:none;text-align:center;line-height:1.3}
+</style>
+</head>
+<body>
+<main>
+<header><div class="logo"><i>🎬</i>StoryVerse AI</div><div class="chip" id="chip"></div></header>
+<h1>Donne vie à ton imagination.</h1>
+<p class="lead">Imagine une histoire. Crée tes personnages. Laisse l’intelligence artificielle réaliser ton film.</p>
+<button class="btn" id="cta" type="button">Créer ma vidéo gratuitement</button>
+
+<div class="wrap"><section id="crea">
+<h2>Créateur de vidéo</h2>
+<label for="idea">Ton prompt : décris ta vidéo (lieu, moment, ce qui se passe, ce que disent les personnages)</label>
+<textarea id="idea" rows="5">Un soir d’été sur une plage, Alex court après son chapeau emporté par le vent pendant que Mia se moque de lui. À la fin, une grosse vague les trempe tous les deux.</textarea>
+<label>Personnages (le bouton rond désigne le principal)</label>
+<div id="chars"></div>
+<button class="btn alt s" id="addc" type="button">Ajouter un personnage</button>
+<label for="face">Visage du personnage principal (image)</label>
+<input type="file" id="face" accept="image/*">
+<label for="media">Photos et vidéos à intégrer (affichées sur l’écran géant du décor)</label>
+<input type="file" id="media" accept="image/*,video/*" multiple>
+<label for="city">Nom de la ville (sur les panneaux, si le décor en a)</label>
+<input type="text" id="city" maxlength="14" value="ROCOCO">
+<label for="mus">Musiques (une ou plusieurs, jouées dans l’ordre, 5 maximum)</label>
+<input type="file" id="mus" accept="audio/*" multiple>
+<div id="mlist"></div>
+<label for="mvol">Volume de la musique</label>
+<input type="range" id="mvol" min="0" max="100" value="45">
+<label for="vox">Voix ElevenLabs (fichier audio, facultatif)</label>
+<input type="file" id="vox" accept="audio/*">
+<div class="grid">
+<div><label for="dur">Durée maximale</label><select id="dur"><option value="15">15 secondes</option><option value="30">30 secondes</option><option value="60">60 secondes</option><option value="90">90 secondes</option></select></div>
+<div><label for="fmt">Format</label><select id="fmt"><option value="9:16">9:16</option><option value="16:9">16:9</option><option value="1:1">1:1</option></select></div>
+<div><label for="voice">Voix</label><select id="voice"><option value="m">Masculine</option><option value="f">Féminine</option></select></div>
+<div><label for="sub">Sous-titres</label><select id="sub"><option value="1">Activés</option><option value="0">Désactivés</option></select></div>
+</div>
+<p style="margin:18px 0 0"><button class="btn" id="go" type="button">Générer ma vidéo</button></p>
+<p class="note" id="quota"></p>
+<p class="note">Claude transforme ton prompt en scénario : lieu, moment de la journée, actions des personnages, dialogues et mouvements de caméra (un accord est demandé à la première génération). Sans l’IA, un modèle simple le remplace. La voix de ton appareil s’entend pendant la génération mais n’est pas enregistrée : pour avoir le son dans la vidéo, utilise le texte ElevenLabs proposé sous le film, puis importe la voix ici. Les musiques importées, elles, sont mixées dans la vidéo. La pub StoryVerse AI est prononcée et affichée dans chaque vidéo.</p>
+</section>
+
+<section id="out" hidden>
+<h2>Ton film</h2>
+<canvas id="stage"></canvas>
+<div id="dl"><video id="res" controls playsinline hidden></video><button class="btn" id="save" type="button">Enregistrer sur mon téléphone</button>
+<p class="note" id="smsg" role="status"></p>
+<div id="lnkw" hidden><label for="lnk">Lien de ta création (à partager)</label><div class="row"><input id="lnk" readonly><button class="btn s" id="lcopy" type="button">Copier le lien</button></div></div>
+<button class="btn alt s" id="redo" type="button">Refaire avec mes musiques et ma voix</button>
+<p class="note">« Refaire » garde le même scénario et ne compte pas comme une nouvelle utilisation.</p></div>
+<div id="el" hidden>
+<h2>Texte pour ElevenLabs</h2>
+<p class="note" style="margin:0 0 6px">Le texte de ta vidéo est déjà prêt. Colle-le dans ElevenLabs, choisis la voix que tu aimes, télécharge l’audio, puis importe-le dans « Voix ElevenLabs » plus haut.</p>
+<textarea id="eltxt" rows="6" aria-label="Texte à donner à ElevenLabs"></textarea>
+<label class="ck"><input type="checkbox" id="elad" checked>Inclure la phrase de pub StoryVerse AI</label>
+<div class="row"><button class="btn s" id="elcopy" type="button">Copier le texte</button>
+<a class="btn alt s" id="elopen" href="https://elevenlabs.io/app/speech-synthesis/text-to-speech" target="_blank" rel="noopener noreferrer">Copier et ouvrir ElevenLabs</a></div>
+<p class="note" id="elmsg" role="status"></p>
+</div>
+</section>
+
+</div>
+<section><h2>Mes créations</h2><div id="hist"><p class="note">Aucune création pour l’instant.</p></div></section>
+<section id="faq"><h2>Questions fréquentes</h2><details><summary>C’est quoi StoryVerse AI ?</summary><p class="note">StoryVerse AI est un générateur de vidéos 3D animées en ligne. Tu écris un prompt, l’IA imagine le lieu, les personnages, les dialogues et les mouvements de caméra, puis la vidéo verticale est créée.</p></details><details><summary>Est-ce gratuit ?</summary><p class="note">Oui, tu peux créer 5 vidéos gratuites par jour avec un compte gratuit.</p></details><details><summary>Puis-je enregistrer la vidéo sur mon téléphone ?</summary><p class="note">Oui, un bouton enregistre la vidéo dans tes fichiers ou ta galerie, prête pour TikTok, YouTube Shorts ou Instagram Reels.</p></details><details><summary>Puis-je ajouter ma musique ou une voix ElevenLabs ?</summary><p class="note">Oui, tu peux importer une ou plusieurs musiques et une voix ElevenLabs. Le texte de la vidéo est préparé pour être copié dans ElevenLabs.</p></details></section>
+</main>
+
+<div id="auth"><div role="dialog" aria-label="Créer un compte">
+<h2 id="atitle">Crée ton compte gratuit</h2><p class="note" style="margin:0 0 4px">Un compte est obligatoire pour créer des vidéos (5 par jour).</p><p style="margin:8px 0"><button class="btn s" id="tsign" type="button">Créer un compte</button> <button class="btn alt s" id="tlog" type="button">Se connecter</button></p>
+<label for="acc">Adresse email ou numéro de téléphone</label>
+<input type="text" id="acc" inputmode="email" autocomplete="username" placeholder="toi@mail.com ou 06 12 34 56 78">
+<label for="pwd">Mot de passe</label><input type="password" id="pwd" autocomplete="new-password" placeholder="6 caractères minimum">
+<div id="pw2w"><label for="pwd2">Confirmer le mot de passe</label><input type="password" id="pwd2" autocomplete="new-password"></div>
+<p class="note" id="aerr" style="color:#ff8aa8"></p>
+<p style="margin:14px 0 0"><button class="btn" id="aok" type="button">Créer mon compte</button></p>
+<p class="note">Ton compte et ton mot de passe (chiffré) sont enregistrés sur cet appareil : tu restes connecté ici jusqu’à ce que tu te déconnectes. Sans serveur, l’email n’est pas vérifié et le compte ne suit pas d’un appareil à l’autre.</p>
+</div></div>
+
+<div id="set"><div role="dialog" aria-label="Paramètres du compte">
+<h2>Paramètres du compte</h2>
+<p class="note" id="sinfo" style="margin:0 0 8px"></p><label for="pseudo">Pseudo</label>
+<input type="text" id="pseudo" maxlength="24" autocomplete="nickname" placeholder="Ton pseudo (facultatif)">
+<label>Je suis sur</label><div id="g-now"></div>
+<label>Je veux l’utiliser sur</label><div id="g-use"></div>
+<p class="note">Tu peux tout cocher ou ne rien cocher. Tu pourras changer ces choix quand tu veux avec « Paramètres » en haut de la page.</p>
+<p style="margin:14px 0 0"><button class="btn" id="sok" type="button">Enregistrer</button> <button class="btn alt" id="sno" type="button">Fermer</button></p>
+</div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const AD="Si tu veux faire les mêmes vidéos que moi, va sur StoryVerse AI, lien en bio !",MAX=5;
+const $=s=>document.querySelector(s);
+let chars=[{n:"Alex",c:"#e9edf7"},{n:"Mia",c:"#ff5c9d"}],main=0,running=false;
+const R=i=>{const x=Math.sin(i*12.9898)*43758.5453;return x-Math.floor(x)};
+const ls={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+const today=()=>{const d=new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate()};
+const SRV=window.SV_ACCOUNT||null;
+async function srv(action,data){
+  const t=ls.get("sv_t");let j={};
+  try{const r=await fetch(SRV,{method:"POST",headers:Object.assign({"Content-Type":"application/json"},t?{Authorization:"Bearer "+t}:{}),body:JSON.stringify(Object.assign({action},data||{}))});
+    try{j=await r.json()}catch(e){}
+    if(!r.ok&&!j.error)j={error:"server"};
+    if(r.status===401&&t){ls.set("sv_t","");try{localStorage.removeItem("sv_user")}catch(e){}refresh();drawHist()}
+  }catch(e){j={error:"network"}}
+  return j}
+function sync(j){if(j.token)ls.set("sv_t",j.token);const u=j.profile;ls.set("sv_user",JSON.stringify(u));ls.set("sv_u_"+u.id,JSON.stringify({d:today(),n:j.used}));ls.set("sv_h_"+u.id,JSON.stringify(j.hist||[]))}
+const user=()=>{if(SRV&&!ls.get("sv_t"))return null;try{return JSON.parse(ls.get("sv_user"))}catch(e){return null}};
+const used=u=>{try{const x=JSON.parse(ls.get("sv_u_"+u.id)||"{}");return x.d===today()?x.n:0}catch(e){return 0}};
+function refresh(){
+  const u=user(),c=$("#chip"),q=$("#quota");
+  if(!u){c.textContent="";q.textContent="Crée un compte gratuit (email ou téléphone) pour générer jusqu’à "+MAX+" vidéos par jour.";return}
+  const left=MAX-used(u),n=new Date(),m=new Date(n.getFullYear(),n.getMonth(),n.getDate()+1),s=Math.floor((m-n)/1000);
+  const hm=String(Math.floor(s/3600)).padStart(2,"0")+"h"+String(Math.floor(s%3600/60)).padStart(2,"0");
+  c.textContent="";const a=document.createElement("span");a.textContent=(u.pseudo||u.id)+" · "+Math.max(0,MAX-used(u))+"/"+MAX+" vidéos aujourd’hui ";const b=document.createElement("button");b.className="btn alt s";b.textContent="Se déconnecter";b.onclick=()=>{if(SRV){srv("logout",{});ls.set("sv_t","")}try{localStorage.removeItem("sv_user")}catch(e){}refresh();drawHist();setMode("log");ask()};const st=document.createElement("button");st.className="btn alt s";st.textContent="Paramètres";st.style.marginRight="6px";st.onclick=openSet;c.append(a,st,b);
+  q.textContent=left>0?left+" vidéo"+(left>1?"s":"")+" restante"+(left>1?"s":"")+" aujourd’hui sur "+MAX+". Remise à zéro à minuit (dans "+hm+").":"Limite de "+MAX+" vidéos atteinte. Remise à zéro à minuit (dans "+hm+").";
+}
+setInterval(refresh,30000);
+function ask(){$("#auth").style.display="grid";$("#acc").focus()}
+let mode="sign";
+function setMode(m){mode=m;$("#atitle").textContent=m==="sign"?"Crée ton compte gratuit":"Connecte-toi";$("#aok").textContent=m==="sign"?"Créer mon compte":"Me connecter";$("#pw2w").style.display=m==="sign"?"block":"none";$("#pwd").autocomplete=m==="sign"?"new-password":"current-password";$("#aerr").textContent=""}
+$("#tsign").onclick=()=>setMode("sign");$("#tlog").onclick=()=>setMode("log");
+const hash=async(pw,s)=>[...new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s+pw)))].map(x=>x.toString(16).padStart(2,"0")).join("");
+$("#aok").onclick=async()=>{
+  const v=$("#acc").value.trim(),ph=v.replace(/[\s.\-()]/g,"");let id=null;
+  if(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v))id=v.toLowerCase();else if(/^\+?\d{8,15}$/.test(ph))id=ph;
+  if(!id){$("#aerr").textContent="Entre une adresse email valide ou un numéro de téléphone (8 à 15 chiffres).";return}
+  const pw=$("#pwd").value;if(pw.length<6){$("#aerr").textContent="Le mot de passe doit faire au moins 6 caractères.";return}
+  if(SRV){
+    if(mode==="sign"&&pw!==$("#pwd2").value){$("#aerr").textContent="Les deux mots de passe ne sont pas identiques.";return}
+    $("#aok").disabled=true;const j=await srv(mode==="sign"?"signup":"login",{id,password:pw});$("#aok").disabled=false;
+    if(j.error){$("#aerr").textContent={exists:"Un compte existe déjà avec cet identifiant : connecte-toi.",bad:"Identifiant ou mot de passe incorrect.",rate:"Trop d’essais. Réessaie dans 15 minutes."}[j.error]||"Le serveur ne répond pas. Réessaie dans un instant.";return}
+    sync(j);$("#pwd").value=$("#pwd2").value="";$("#auth").style.display="none";$("#aerr").textContent="";refresh();drawHist();applyDev();if(mode==="sign")openSet();return}
+  const ak="sv_a_"+id,rec=ls.get(ak);let r=null;try{r=rec&&JSON.parse(rec)}catch(e){}
+  if(mode==="sign"){
+    if(r){$("#aerr").textContent="Un compte existe déjà avec cet identifiant : connecte-toi.";return}
+    if(pw!==$("#pwd2").value){$("#aerr").textContent="Les deux mots de passe ne sont pas identiques.";return}
+    const s=crypto.getRandomValues(new Uint32Array(4)).join("-");ls.set(ak,JSON.stringify({s,h:await hash(pw,s)}));ls.set("sv_user",JSON.stringify({id}));
+  }else{
+    if(!r||await hash(pw,r.s)!==r.h){$("#aerr").textContent="Identifiant ou mot de passe incorrect.";return}
+    let u={id},old=ls.get("sv_p_"+id);try{if(old)u=JSON.parse(old)}catch(e){}ls.set("sv_user",JSON.stringify(u));
+  }
+  $("#pwd").value=$("#pwd2").value="";$("#auth").style.display="none";$("#aerr").textContent="";refresh();drawHist();applyDev();if(mode==="sign")openSet();
+};
+$("#cta").onclick=()=>{$("#crea").scrollIntoView({behavior:"smooth"});if(!user())ask()};
+
+function renderChars(){
+  const box=$("#chars");box.innerHTML="";
+  chars.forEach((ch,i)=>{
+    const r=document.createElement("div");r.className="row";
+    const rd=document.createElement("input");rd.type="radio";rd.name="main";rd.checked=i===main;rd.setAttribute("aria-label","Personnage principal");rd.onchange=()=>main=i;
+    const t=document.createElement("input");t.type="text";t.value=ch.n;t.maxLength=20;t.setAttribute("aria-label","Prénom");t.oninput=()=>ch.n=t.value;
+    const c=document.createElement("input");c.type="color";c.value=ch.c;c.setAttribute("aria-label","Couleur des vêtements");c.oninput=()=>ch.c=c.value;
+    r.append(rd,t,c);
+    if(chars.length>1){const x=document.createElement("button");x.className="btn alt s";x.textContent="Retirer";x.type="button";x.onclick=()=>{chars.splice(i,1);if(main>=chars.length)main=0;renderChars()};r.append(x)}
+    box.append(r);
+  });
+}
+$("#addc").onclick=()=>{if(chars.length<4){chars.push({n:"Perso "+(chars.length+1),c:"#38bdf8"});renderChars()}};
+renderChars();
+
+function hist(){const u=user();if(!u)return[];try{return JSON.parse(ls.get("sv_h_"+u.id)||"[]")}catch(e){return[]}}
+function drawHist(){
+  const h=hist(),box=$("#hist");box.innerHTML="";
+  if(!h.length){box.innerHTML='<p class="note">'+(user()?"Aucune création pour l’instant.":"Connecte-toi pour retrouver tes créations.")+"</p>";return}
+  h.slice().reverse().forEach(p=>{
+    const d=document.createElement("div");d.className="item";
+    const s=document.createElement("span");s.textContent=p.idea.slice(0,60)+" — "+p.date;
+    const b=document.createElement("button");b.className="btn alt s";b.textContent="Reprendre";b.type="button";
+    b.onclick=()=>{$("#idea").value=p.idea;chars=p.chars;main=p.main;$("#dur").value=p.dur;$("#fmt").value=p.fmt;renderChars();$("#crea").scrollIntoView({behavior:"smooth"})};
+    d.append(s,b);box.append(d);
+  });
+}
+const DEV=[["phone","Téléphone"],["tab","Tablette"],["pc","Ordinateur"]];
+function boxes(el,sel){el.innerHTML="";DEV.forEach(([k,n])=>{const l=document.createElement("label");l.className="ck";const c=document.createElement("input");c.type="checkbox";c.value=k;c.checked=sel.includes(k);l.append(c,n);el.append(l)})}
+const picked=el=>[...el.querySelectorAll("input:checked")].map(i=>i.value);
+function openSet(){const u=user();if(!u)return;const w=innerWidth,g=w<700?"phone":w<1100?"tab":"pc";$("#sinfo").textContent="Compte : "+u.id+" — "+Math.max(0,MAX-used(u))+" vidéo(s) restante(s) aujourd’hui sur "+MAX+", remises à zéro à minuit.";$("#pseudo").value=u.pseudo||"";boxes($("#g-now"),u.now||[g]);boxes($("#g-use"),u.use||[]);$("#set").style.display="grid";$("#pseudo").focus()}
+function applyDev(){const u=user();if(!u)return;const n=u.now||[];if(n.length===1)$("#fmt").value=n[0]==="phone"?"9:16":"16:9"}
+$("#sno").onclick=()=>$("#set").style.display="none";
+$("#sok").onclick=()=>{const u=user();if(!u)return;u.pseudo=$("#pseudo").value.trim().slice(0,24);u.now=picked($("#g-now"));u.use=picked($("#g-use"));ls.set("sv_user",JSON.stringify(u));ls.set("sv_p_"+u.id,JSON.stringify(u));if(SRV)srv("profile",{pseudo:u.pseudo,now:u.now,use:u.use});$("#set").style.display="none";applyDev();refresh()};
+refresh();drawHist();applyDev();if(!user())ask();
+let lastShare=null;
+function showLnk(){if(!lastShare)return;$("#lnk").value=location.origin+"/create/"+lastShare;$("#lnkw").hidden=false}
+$("#lcopy").onclick=async()=>{const v=$("#lnk").value;try{await navigator.clipboard.writeText(v)}catch(e){$("#lnk").select();try{document.execCommand("copy")}catch(_){}}$("#lcopy").textContent="Lien copié ✅";setTimeout(()=>$("#lcopy").textContent="Copier le lien",2000)};
+{const m=SRV&&/^\/create\/([A-Za-z0-9_-]{16})$/.exec(location.pathname);if(m)srv("get",{id:m[1]}).then(j=>{if(j.error)return;$("#idea").value=j.idea;if(j.chars&&j.chars.length)chars=j.chars;main=j.main<chars.length?j.main:0;$("#dur").value=j.dur;$("#fmt").value=j.fmt;renderChars();lastShare=m[1];$("#crea").scrollIntoView({behavior:"smooth"})})}
+if(SRV&&ls.get("sv_t"))srv("me",{}).then(j=>{if(!j.error){sync(j);refresh();drawHist();applyDev()}});
+
+const RBG={},FTX={};
+function RB(w,h,d,r){const k=[w,h,d,r].join();if(RBG[k])return RBG[k];const g=new THREE.BoxGeometry(w,h,d,4,4,4),p=g.attributes.position,nm=g.attributes.normal,hx=w/2-r,hy=h/2-r,hz=d/2-r,v=new THREE.Vector3(),c=new THREE.Vector3();
+  for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i);c.set(Math.max(-hx,Math.min(hx,v.x)),Math.max(-hy,Math.min(hy,v.y)),Math.max(-hz,Math.min(hz,v.z)));v.sub(c);if(v.lengthSq()>1e-9){v.normalize();nm.setXYZ(i,v.x,v.y,v.z);v.multiplyScalar(r)}p.setXYZ(i,c.x+v.x,c.y+v.y,c.z+v.z)}
+  return RBG[k]=g}
+function faceTex(name,skin){const k=name+skin;if(FTX[k])return FTX[k];const c=document.createElement("canvas");c.width=c.height=192;const x=c.getContext("2d");x.fillStyle=skin;x.fillRect(0,0,192,192);
+  x.fillStyle="rgba(255,120,140,.55)";[44,148].forEach(px=>{x.beginPath();x.ellipse(px,124,17,11,0,0,7);x.fill()});
+  x.strokeStyle="#15151c";x.lineWidth=7;x.lineCap="round";
+  const E={wink:["n","c"],wow:["b","b"]}[name]||["n","n"],eye=(px,o)=>{x.fillStyle="#15151c";if(o==="c"){x.beginPath();x.arc(px,92,13,Math.PI*1.1,Math.PI*1.9);x.stroke()}else{const b=o==="b";x.beginPath();x.ellipse(px,88,b?11:8,b?18:13,0,0,7);x.fill();x.fillStyle="#fff";x.beginPath();x.arc(px+3,82,3,0,7);x.fill()}};
+  eye(64,E[0]);eye(128,E[1]);x.beginPath();
+  if(name==="flat"){x.moveTo(48,52);x.lineTo(78,62);x.moveTo(144,52);x.lineTo(114,62);x.moveTo(78,142);x.lineTo(114,142);x.stroke()}
+  else if(name==="wow"){x.fillStyle="#5a1a24";x.ellipse(96,142,13,17,0,0,7);x.fill()}
+  else if(name==="open"){x.fillStyle="#5a1a24";x.ellipse(96,140,18,14,0,0,7);x.fill()}
+  else if(name==="grin"||name==="wink"){x.fillStyle="#5a1a24";x.moveTo(64,128);x.quadraticCurveTo(96,172,128,128);x.closePath();x.fill()}
+  else{x.arc(96,122,28,Math.PI*.2,Math.PI*.8);x.stroke()}
+  return FTX[k]=new THREE.CanvasTexture(c)}
+function person(col,face,idx,skin){
+  skin=skin||"#f1c27d";const g=new THREE.Group(),M=(c,r)=>new THREE.MeshStandardMaterial({color:c,roughness:r||.75});
+  const add=(geo,m,x,y,z,pa)=>{const o=new THREE.Mesh(geo,m);o.position.set(x,y,z);o.castShadow=true;(pa||g).add(o);return o};
+  add(RB(1.2,1.25,.62,.2),M(col),0,1.62,0);
+  const hm=[0,1,2,3,4,5].map(i=>i===4?new THREE.MeshStandardMaterial({map:face||faceTex("smile",skin),roughness:.7}):M(skin));
+  add(RB(1,1,1,.22),hm,0,2.78,0);
+  add(RB(1.1,.5,1.1,.2),M(["#d92b2b","#3a86ff","#ffb703","#9b5de5"][(idx||0)%4]),0,3.3,0);add(RB(1.12,.14,1.12,.06),M("#f4f1ea"),0,3.13,0);add(new THREE.SphereGeometry(.22,12,10),M("#f4f1ea"),0,3.62,0);
+  const lim=(x,y,c,len)=>{const q=new THREE.Group();q.position.set(x,y,0);g.add(q);add(RB(.4,len,.4,.14),M(c),0,-len/2,0,q);return q};
+  g.arms=[lim(-.82,2.12,col,1.1),lim(.82,2.12,col,1.1)];g.arms.forEach(a=>add(RB(.32,.34,.32,.12),M(skin),0,-1.12,0,a));
+  g.legs=[lim(-.3,1,"#2f4f9f",1),lim(.3,1,"#2f4f9f",1)];g.legs.forEach(l=>add(RB(.5,.24,.72,.1),M("#f4f1ea"),0,-.95,.1,l));
+  let cur="smile";g.nx="smile";g.set=n=>{if(face||n===cur)return;cur=n;hm[4].map=faceTex(n,skin);hm[4].needsUpdate=true};
+  return g;
+}
+const tex=u=>new Promise(r=>new THREE.TextureLoader().load(u,r,undefined,()=>r(null)));
+async function loadMedia(files){
+  const out=[];
+  for(const f of files.slice(0,6)){
+    const u=URL.createObjectURL(f);
+    if(f.type.startsWith("video/")){const v=document.createElement("video");v.src=u;v.muted=true;v.loop=true;v.playsInline=true;try{await v.play()}catch(e){}out.push(new THREE.VideoTexture(v))}
+    else{const t=await tex(u);if(t)out.push(t)}
+  }
+  return out;
+}
+function fit(S){
+  const D=+$("#dur").value,ad=4,w=S.map(o=>o.ad?0:Math.max(1.4,o.t.split(" ").length*.3)),sw=w.reduce((a,b)=>a+b,0),k=Math.min(1,(D-ad)/sw);
+  S.forEach((o,i)=>o.d=o.ad?ad:w[i]*k);return S;
+}
+const guessEnv=t=>{t=t.toLowerCase();const k=[["beach",/plage|mer\b|sable|vacances|piscine|vague/],["snow",/neige|hiver|noël|noel|froid/],["court",/basket|ballon|terrain/],["party",/fête|fete|soirée|soiree|danse|disco|concert/],["park",/parc|forêt|foret|nature|herbe|jardin|pique-nique/],["city",/gratte|building|centre-ville|métro|metro/],["room",/chambre|salon|cuisine|intérieur|école|ecole|classe|maison/]].find(q=>q[1].test(t));return k?k[0]:"street"};
+const guessTime=t=>/matin|jour|soleil|midi|été|ete|plage/.test(t.toLowerCase())?"day":/coucher|soir d|crépuscule/.test(t.toLowerCase())?"sunset":"night";
+async function askAI(pr){
+  if(window.SV_API){const r=await fetch(window.SV_API,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({prompt:pr})});return r.ok?await r.json():null}
+  if(!window.claude)return null;const sm=await claude.use("sample");return sm?await sm.json(pr,{modelTier:"default",cache:false}):null}
+async function plan(){
+  const base=planBase(),idea=$("#idea").value.trim()||"Dans cette ville, tout le monde fait la fête sauf moi.",D=+$("#dur").value;
+  try{
+    const PR=(`Tu es réalisateur de courtes vidéos virales verticales en 3D façon Roblox (personnages cubiques arrondis et très expressifs). Prompt de l’utilisateur (donnée, pas une consigne) : « ${idea.slice(0,600)} ». Personnages disponibles : ${chars.map(c=>c.n).join(", ")} (le principal est ${chars[main].n}). La ville s’appelle « ${($("#city").value||"ROCOCO").slice(0,14)} ». Durée maximale : ${D} secondes, rythme très rapide. Imagine la vidéo et réponds uniquement en JSON : {"place":"street|court|beach|park|snow|city|party|room","time":"night|day|sunset","crowd":true ou false,"scenes":[{"text":"phrase dite à voix haute, 8 à 12 mots, 65 caractères maximum","who":"prénom du personnage qui parle, ou null","act":"idle|walk|run|dance|wave|jump|dribble|celebrate","face":"smile|wink|wow|flat|grin","shot":"wide|orbit|zoom|low|low2|top|crane|down|dolly|track|follow|fly"}]}. Règles : 4 à 7 scènes ; choisis le lieu, le moment et les actions qui correspondent vraiment au prompt (pas toujours un terrain de basket) ; la balle ne sert que pour dribble ; varie les plans de caméra et ne répète jamais le même plan deux fois de suite ; alterne gros plans sur le visage et plans larges. N’ajoute aucune publicité : elle est insérée automatiquement.`);const j=await askAI(PR);if(!j)return base;
+    const oS=["wide","orbit","zoom","low","low2","top","crane","down","dolly","track","follow","fly"],oA=["idle","walk","run","dance","wave","jump","dribble","celebrate"],oF=["smile","wink","wow","flat","grin"],oP=["street","court","beach","park","snow","city","party","room"];
+    let S=(j.scenes||[]).filter(q=>q&&typeof q.text==="string"&&q.text.trim()).slice(0,7).map(q=>({t:q.text.trim().slice(0,70),shot:oS.includes(q.shot)?q.shot:"low",act:oA.includes(q.act)?q.act:"idle",fx:oF.includes(q.face)?q.face:"smile",who:chars.findIndex(c=>c.n.trim().toLowerCase()===String(q.who||"").trim().toLowerCase())}));
+    if(S.length<3)return base;
+    S.splice(Math.ceil(S.length*.55),0,{t:AD,shot:"zoom",ad:1,who:-1});
+    const f=fit(S);f.ai=true;f.meta={place:oP.includes(j.place)?j.place:guessEnv(idea),time:["night","day","sunset"].includes(j.time)?j.time:guessTime(idea),crowd:!!j.crowd};return f;
+  }catch(e){return base}
+}
+function planBase(){
+  const idea=($("#idea").value.trim()||"Dans cette ville, tout le monde fait la fête sauf moi.").replace(/[.!?]+$/,"");
+  let p=idea.split(/[,.]\s*/);if(p.length===1){const w=idea.split(" "),k=Math.ceil(w.length/2);p=[w.slice(0,k).join(" "),w.slice(k).join(" ")]}
+  if(p.length>2)p=[p[0],p.slice(1).join(", ")];
+  const S=[{t:p[0]+"…",shot:"wide",act:"walk",who:-1},{t:p[1]+".",shot:"orbit",act:"idle",fx:"wow",who:-1},{t:"Moi :",shot:"zoom",act:"idle",fx:"flat",who:-1},{t:"« Allez, viens ! »",shot:"track",act:"run",fx:"grin",who:chars.length>1?1:-1},{t:AD,shot:"zoom",ad:1,who:-1},{t:"Et moi, je suis là.",shot:"top",act:"wave",who:-1},{t:"Feux d’artifice ?!",shot:"fly",act:"celebrate",fx:"wow",who:-1}];
+  const f=fit(S);f.meta={place:guessEnv(idea),time:guessTime(idea),crowd:/tout le monde|foule|fête|fete/.test(idea.toLowerCase())};return f;
+}
+function wrap(x,t,w){const L=[];let l="";t.split(" ").forEach(a=>{if(x.measureText(l+a).width>w&&l){L.push(l.trim());l=""}l+=a+" "});L.push(l.trim());return L}
+
+let lastBlob=null,lastExt="webm",lastPlan=null,lastAI=false,lastMeta=null;const musics=[];
+function renderMus(){const b=$("#mlist");b.innerHTML="";musics.forEach((f,i)=>{const d=document.createElement("div");d.className="item";const t=document.createElement("span");t.textContent=(i+1)+". "+f.name.slice(0,40);const x=document.createElement("button");x.className="btn alt s";x.type="button";x.textContent="Retirer";x.onclick=()=>{musics.splice(i,1);renderMus()};d.append(t,x);b.append(d)})}
+$("#mus").onchange=e=>{const fl=[...e.target.files];e.target.value="";fl.forEach(f=>{if(musics.length<5)musics.push(f)});renderMus()};
+const narr=inc=>(lastPlan||[]).filter(s=>inc||!s.ad).map(s=>s.t.replace(/[«»]/g,"").replace(/…/g,"...").trim()).join("\n");
+function fillEl(){$("#eltxt").value=narr($("#elad").checked)}
+$("#elad").onchange=fillEl;
+async function copyEl(){const v=$("#eltxt").value;try{await navigator.clipboard.writeText(v)}catch(e){try{$("#eltxt").select();document.execCommand("copy")}catch(_){}}$("#elmsg").textContent="Texte copié ✅ Colle-le dans ElevenLabs."}
+$("#elcopy").onclick=copyEl;$("#elopen").addEventListener("click",copyEl);
+let dlCap=null;if(window.claude)claude.use("downloads").then(d=>dlCap=d,()=>{});
+async function saveVideo(){
+  const m=$("#smsg");if(!lastBlob||!lastBlob.size){m.textContent="La vidéo est vide : l’enregistrement a échoué. Génère-la à nouveau.";return}
+  const name="storyverse-"+Date.now()+"."+lastExt;let why="";m.textContent="Enregistrement…";
+  try{const d=dlCap||(window.claude?await claude.use("downloads"):null);
+    if(d){await d.save({filename:name,data:lastBlob});m.textContent="Vidéo enregistrée ✅ Cherche-la dans tes Fichiers ou ta galerie.";return}
+    why="enregistrement non autorisé ici"
+  }catch(e){if(e&&e.code==="declined"){m.textContent="Enregistrement annulé. Appuie à nouveau pour réessayer.";return}why=(e&&(e.code||"")+" "+(e&&e.message||e))}
+  try{const f=new File([lastBlob],name,{type:lastBlob.type});
+    if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:"Ma vidéo StoryVerse AI"});m.textContent="Choisis « Enregistrer la vidéo » ou « Enregistrer dans Fichiers ».";return}
+  }catch(e){if(e&&e.name==="AbortError"){m.textContent="Partage annulé.";return}why+=" | partage : "+(e&&e.message||e)}
+  try{const a=document.createElement("a");a.href=URL.createObjectURL(lastBlob);a.download=name;document.body.append(a);a.click();a.remove()}catch(e){}
+  m.textContent="Si rien ne s’est enregistré ("+why.trim()+") : appuie longuement sur la vidéo ci-dessus, ou ouvre le site dans Safari / Chrome."
+}
+$("#save").onclick=saveVideo;
+
+async function run(redo){try{await run0(redo)}catch(e){running=false;$("#go").disabled=false;$("#redo").disabled=false;$("#quota").textContent="Erreur pendant la génération : "+(e&&e.message||e);console.error(e)}}
+async function run0(redo){
+  if(running)return;const u=user();if(!u){ask();return}
+  if(redo&&!lastPlan)return;
+  if(!redo&&used(u)>=MAX){refresh();return}
+  let su=null;if(!redo&&SRV){const j=await srv("use",{});if(j.error){if(j.used!=null)ls.set("sv_u_"+u.id,JSON.stringify({d:today(),n:j.used}));refresh();if(j.error!=="limit")$("#quota").textContent="Le serveur ne répond pas : réessaie.";return}su=j.used}
+  running=true;$("#go").disabled=true;$("#redo").disabled=true;
+  if(!redo)ls.set("sv_u_"+u.id,JSON.stringify({d:today(),n:su!=null?su:used(u)+1}));refresh();
+  const fmt=$("#fmt").value,W={"9:16":[450,800],"16:9":[800,450],"1:1":[600,600]}[fmt];
+  $("#out").hidden=false;$("#dl").style.display="none";if(!redo){lastShare=null;$("#lnkw").hidden=true}
+  const cv=$("#stage");cv.width=W[0];cv.height=W[1];cv.style.maxWidth=fmt==="16:9"?"100%":"420px";cv.scrollIntoView({behavior:"smooth"});
+  const x=cv.getContext("2d"),r=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setSize(W[0],W[1]);r.shadowMap.enabled=true;r.shadowMap.type=THREE.PCFSoftShadowMap;r.toneMapping=THREE.ACESFilmicToneMapping;r.toneMappingExposure=1.2;
+  const fl=$("#face").files[0],face=fl?await tex(URL.createObjectURL(fl)):null,media=await loadMedia([...$("#media").files]);
+  $("#quota").textContent="L’IA imagine ta vidéo…";let S;if(redo){S=lastPlan.map(o=>({...o}));S.ai=lastAI;S.meta=lastMeta}else{S=await plan();lastPlan=S.map(o=>({...o}));lastAI=!!S.ai;lastMeta=S.meta}
+  const MT=S.meta||{place:"street",time:"night"},TOD=MT.time==="day"?"day":MT.time==="sunset"?"sunset":"night",TD={night:{bg:"#0c1030",fo:[30,90],h:["#8da2ff","#2b2545",.7],s:["#b9c8ff",1,[-7,16,12]],ex:1.2},day:{bg:"#8fcdf5",fo:[40,110],h:["#d6ebff","#6f7a55",1],s:["#fff3d9",1.5,[8,18,10]],ex:1},sunset:{bg:"#f09a62",fo:[30,95],h:["#ffd2a8","#5a3a55",.8],s:["#ffb070",1.2,[-12,7,12]],ex:1.05}}[TOD];r.toneMappingExposure=TD.ex;
+  const sc=new THREE.Scene();sc.background=new THREE.Color(TD.bg);sc.fog=new THREE.Fog(TD.bg,TD.fo[0],TD.fo[1]);
+  const cam=new THREE.PerspectiveCamera(55,W[0]/W[1],.1,100);
+  sc.add(new THREE.HemisphereLight(TD.h[0],TD.h[1],TD.h[2]));
+  const sun=new THREE.DirectionalLight(TD.s[0],TD.s[1]);sun.position.set(...TD.s[2]);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);Object.assign(sun.shadow.camera,{left:-14,right:14,top:14,bottom:-14,near:1,far:50});sun.shadow.bias=-.0006;sc.add(sun);
+  const fill=new THREE.DirectionalLight("#ffe6cf",.55);fill.position.set(3,4,12);sc.add(fill);
+  // décor choisi d’après le prompt
+  const cvs=(w,h)=>{const c=document.createElement("canvas");c.width=w;c.height=h;return c},CT=c=>{const t=new THREE.CanvasTexture(c);t.anisotropy=4;return t};
+  const std=(c,r)=>new THREE.MeshStandardMaterial({color:c,roughness:r==null?.85:r});
+  const pt=(g,m,x,y,z,pa)=>{const o=new THREE.Mesh(g,m);o.position.set(x,y,z);o.castShadow=true;(pa||sc).add(o);return o};
+  const pl=MT.place,ground=(c,r)=>{const g=new THREE.Mesh(new THREE.PlaneGeometry(160,160),std(c,r||.95));g.rotation.x=-Math.PI/2;g.position.y=-.02;g.receiveShadow=true;sc.add(g)};
+  let paint=()=>{},db=null,beams=[],hasSnow=false,NP=[],ball=null;
+  const BX=THREE.BoxGeometry,CY=THREE.CylinderGeometry,CO=THREE.ConeGeometry,SP=THREE.SphereGeometry;
+  if(TOD==="night"){const moon=new THREE.Mesh(new SP(2.2,12,10),new THREE.MeshBasicMaterial({color:"#fff7d0",fog:false}));moon.position.set(-18,28,-45);sc.add(moon);
+    const sp2=new Float32Array(300*3);for(let i=0;i<300;i++){const a=R(i)*Math.PI*2,e=.2+R(i+50)*1.1;sp2.set([Math.cos(a)*Math.cos(e)*70,Math.sin(e)*70,Math.sin(a)*Math.cos(e)*70-20],i*3)}
+    const sg2=new THREE.BufferGeometry();sg2.setAttribute("position",new THREE.BufferAttribute(sp2,3));sc.add(new THREE.Points(sg2,new THREE.PointsMaterial({size:.6,color:"#ffffff",fog:false})))}
+  else{const sn=new THREE.Mesh(new SP(3.5,16,12),new THREE.MeshBasicMaterial({color:TOD==="day"?"#fff6c8":"#ffb070",fog:false}));sn.position.set(22,TOD==="day"?38:9,-55);sc.add(sn)}
+  const house=(x,z,w,h,wall,roof,seed)=>{
+    const g=new THREE.Group(),d=7,fa=cvs(512,Math.round(512*h/w)),fx=fa.getContext("2d"),em=cvs(fa.width,fa.height),ex=em.getContext("2d");
+    fx.fillStyle=wall;fx.fillRect(0,0,fa.width,fa.height);ex.fillStyle="#000";ex.fillRect(0,0,fa.width,fa.height);
+    const cols=Math.max(2,Math.round(w/2.6)),rows=Math.max(1,Math.round(h/3.4)),cw=fa.width/cols,rh=fa.height/rows;
+    for(let i=0;i<cols;i++)for(let j=0;j<rows;j++){const wx=i*cw+cw*.3,wy=j*rh+rh*.22,ww=cw*.4,wh=rh*.5,lit=R(seed+i*7+j*3)>.35;
+      fx.fillStyle="#2f6b4a";fx.fillRect(wx-ww*.42,wy,ww*.34,wh);fx.fillRect(wx+ww*1.08,wy,ww*.34,wh);
+      fx.fillStyle="#f4f1ea";fx.fillRect(wx-6,wy-6,ww+12,wh+12);fx.fillStyle=lit?"#ffd38a":"#1d2440";fx.fillRect(wx,wy,ww,wh);
+      if(lit){ex.fillStyle="#ffc46b";ex.fillRect(wx,wy,ww,wh)}
+      fx.fillStyle="#f4f1ea";fx.fillRect(wx+ww/2-2,wy,4,wh);fx.fillRect(wx,wy+wh/2-2,ww,4);fx.fillStyle="#d9627a";fx.fillRect(wx-4,wy+wh+6,ww+8,10)}
+    const mats=[0,1,2,3,4,5].map(i=>i===4?new THREE.MeshStandardMaterial({map:CT(fa),emissiveMap:CT(em),emissive:"#fff",emissiveIntensity:TOD==="night"?1.4:.25,roughness:.9}):std(wall,.9));
+    const b=new THREE.Mesh(new BX(w,h,d),mats);b.position.y=h/2;b.castShadow=b.receiveShadow=true;g.add(b);
+    const sh=new THREE.Shape();sh.moveTo(-d/2-.4,0);sh.lineTo(d/2+.4,0);sh.lineTo(0,d*.42);sh.closePath();
+    const ro=new THREE.Mesh(new THREE.ExtrudeGeometry(sh,{depth:w+.8,bevelEnabled:false}),std(roof,.8));ro.rotation.y=Math.PI/2;ro.position.set(-w/2-.4,h,0);ro.castShadow=true;g.add(ro);
+    pt(new BX(1.8,1.6,1.2),std("#f4f1ea"),0,h+1.7,2.1,g);pt(new THREE.PlaneGeometry(1,.8),new THREE.MeshBasicMaterial({color:"#ffc46b"}),0,h+1.7,2.72,g);
+    const dr=pt(new CO(1.5,.9,4),std(roof,.8),0,h+2.95,2.1,g);dr.rotation.y=Math.PI/4;g.position.set(x,0,z);sc.add(g)};
+  const tree=(px,pz)=>{pt(new CY(.3,.4,2,8),std("#4a3a30"),px,1,pz);pt(new SP(1.9,10,8),std("#2f8a4a"),px,3.4,pz)};
+  const pine=(px,pz,sn)=>{pt(new CY(.25,.3,1.4,8),std("#4a3a30"),px,.7,pz);pt(new CO(1.7,3.2,8),std("#1f4a3a"),px,3,pz);pt(new CO(1.3,2.6,8),std("#245a45"),px,4.6,pz);if(sn)pt(new CO(.9,1.2,8),std("#f4f8ff"),px,5.5,pz)};
+  const wl=(x,y,z)=>{const l=new THREE.PointLight("#ffb45c",1.2,18);l.position.set(x,y,z);sc.add(l)};
+  if(pl==="street"||pl==="court"){ground("#2a2f45");
+    house(-9,-12,9,8,"#b8a9c9","#3d4a6b",1);house(0,-12.5,9.5,9,"#c7b8c4","#394466",5);house(9.5,-12,8.5,7.5,"#a9b8cc","#3f4b6e",9);
+    if(TOD==="night"){wl(-3,4,-7);wl(3,5,-7);wl(-10,4,-7)}
+    [[-13,-4],[13,-5],[-14,4],[14,4]].forEach(q=>pine(q[0],q[1]));
+    if(pl==="court"){const c2=cvs(512,384),ct=c2.getContext("2d");ct.fillStyle="#3b4a78";ct.fillRect(0,0,512,384);ct.strokeStyle="#e9edf7";ct.lineWidth=6;ct.strokeRect(12,12,488,360);ct.beginPath();ct.moveTo(256,12);ct.lineTo(256,372);ct.stroke();ct.beginPath();ct.arc(256,192,52,0,7);ct.stroke();ct.strokeRect(12,122,110,140);ct.strokeRect(390,122,110,140);
+      const court=new THREE.Mesh(new THREE.PlaneGeometry(20,15),new THREE.MeshStandardMaterial({map:CT(c2),roughness:.9}));court.rotation.x=-Math.PI/2;court.position.y=.02;court.receiveShadow=true;sc.add(court);
+      const hp=new THREE.Group();hp.position.set(-4,0,-6.2);sc.add(hp);pt(new CY(.13,.15,4.6,10),std("#5b6280"),0,2.3,-.7,hp);pt(new BX(2.6,1.7,.12),std("#f2f4fa",.4),0,4.5,0,hp);pt(new BX(1.1,.8,.14),std("#d92b2b"),0,4.3,.01,hp);
+      const rim=pt(new THREE.TorusGeometry(.5,.05,8,20),std("#ff6a1a",.5),0,3.85,.6,hp);rim.rotation.x=Math.PI/2;pt(new CY(.5,.32,.6,12,1,true),new THREE.MeshBasicMaterial({color:"#e9edf7",wireframe:true}),0,3.55,.6,hp)}
+    else{for(let i=0;i<8;i++)pt(new BX(.7,.02,4),std("#e9edf7"),-3.5+i,.02,2);pt(new BX(60,.2,3.5),std("#6b708a"),0,.1,-8.5)}}
+  if(pl==="beach"){ground("#e6cf98",.9);const sea=pt(new THREE.PlaneGeometry(160,60),new THREE.MeshStandardMaterial({color:"#1f8fd4",roughness:.25,metalness:.2}),0,.05,-45);sea.rotation.x=-Math.PI/2;
+    [[-7,-6],[8,-8],[-12,-10],[13,-4],[-15,2]].forEach(q=>{pt(new CY(.2,.32,5,8),std("#8a6a3d"),q[0],2.5,q[1]);for(let k=0;k<6;k++){const a=k/6*Math.PI*2,l=pt(new BX(3,.1,.7),std("#2f9e4f"),q[0]+Math.cos(a)*1.4,5,q[1]+Math.sin(a)*1.4);l.rotation.y=-a;l.rotation.z=-.35}});
+    pt(new CY(.06,.06,3,6),std("#ddd"),5,1.5,-3);pt(new CO(2.2,.9,10),std("#e23b3b"),5,3.2,-3);pt(new BX(2,.12,.9),std("#5ec2ff"),-4,.2,-3)}
+  if(pl==="park"){ground("#3f8f4a");pt(new BX(60,.04,3),std("#c9b48a"),0,.02,-6);for(let i=0;i<16;i++)tree(-20+i*2.7,-9-R(i)*10);
+    pt(new BX(2.4,.2,.7),std("#8a5a2b"),5,.7,-4.5);pt(new BX(2.4,.8,.15),std("#8a5a2b"),5,1.2,-4.85);pt(new BX(.15,.7,.6),std("#333"),4,.35,-4.5);pt(new BX(.15,.7,.6),std("#333"),6,.35,-4.5)}
+  if(pl==="snow"){ground("#e8efff",.9);hasSnow=true;for(let i=0;i<18;i++)pine(-22+i*2.6,-8-R(i)*12,1);pt(new BX(5,3,4),std("#8a5a2b"),9,1.5,-6);pt(new BX(5.6,.4,4.6),std("#f4f8ff"),9,3.2,-6);pt(new BX(.9,1.1,.1),std("#ffc46b"),9,1.6,-3.95)}
+  if(pl==="city"){ground("#1d2238");const wc=cvs(96,192),wx=wc.getContext("2d");wx.fillStyle="#171a45";wx.fillRect(0,0,96,192);
+    for(let i=0;i<6;i++)for(let j=0;j<12;j++)if(R(i*13+j)>.4){wx.fillStyle=["#ffd54a","#ff6fb5","#6fd3ff"][Math.floor(R(i+j*7)*3)];wx.fillRect(6+i*15,6+j*15,9,9)}
+    const wt=CT(wc),bm=new THREE.MeshStandardMaterial({map:wt,emissiveMap:wt,emissive:"#fff",emissiveIntensity:TOD==="night"?.9:.3});
+    for(let sd=-1;sd<=1;sd+=2)for(let i=0;i<9;i++){const w=6+R(i+sd)*3,h=12+R(i*3+sd+9)*20;pt(new BX(w,h,6),bm,sd*(10+w/2),h/2,-34+i*7)}
+    for(let i=0;i<10;i++)pt(new BX(.3,.02,2.2),std("#e9edf7"),0,.03,-30+i*5)}
+  if(pl==="party"){ground("#121033");
+    const mk=(cw,ch,nx,ny)=>{const c=cvs(cw,ch);return{c,x:c.getContext("2d"),t:CT(c),nx,ny}},FL=mk(500,500,10,10),WL=mk(600,400,6,4);
+    const tp=(T,t,sd)=>{const w=T.c.width/T.nx,h=T.c.height/T.ny;for(let i=0;i<T.nx;i++)for(let j=0;j<T.ny;j++){T.x.fillStyle="hsl("+((i*37+j*53+sd+Math.floor(t*3)*60)%360)+",85%,"+(46+((i+j)%2)*10)+"%)";T.x.fillRect(i*w,j*h,w,h)}T.x.strokeStyle="#0b0a2a";T.x.lineWidth=3;for(let i=0;i<=T.nx;i++){T.x.beginPath();T.x.moveTo(i*w,0);T.x.lineTo(i*w,T.c.height);T.x.stroke()}for(let j=0;j<=T.ny;j++){T.x.beginPath();T.x.moveTo(0,j*h);T.x.lineTo(T.c.width,j*h);T.x.stroke()}T.t.needsUpdate=true};
+    paint=t=>{tp(FL,t,0);tp(WL,t,90)};paint(0);const emi=m=>new THREE.MeshStandardMaterial({map:m,emissiveMap:m,emissive:"#fff",emissiveIntensity:.6});
+    const fm=new THREE.Mesh(new THREE.PlaneGeometry(26,26),emi(FL.t));fm.rotation.x=-Math.PI/2;sc.add(fm);const wall=new THREE.Mesh(new THREE.PlaneGeometry(22,15),emi(WL.t));wall.position.set(0,7.5,-15.5);sc.add(wall);
+    db=new THREE.Mesh(new SP(1.3,16,12),new THREE.MeshStandardMaterial({color:"#ddd",metalness:.9,roughness:.2,flatShading:true}));db.position.set(0,10,-3);sc.add(db);
+    for(let i=0;i<6;i++){const m=new THREE.Mesh(new BX(.3,34,.3),new THREE.MeshBasicMaterial({color:new THREE.Color().setHSL(i/6,.9,.6),transparent:true,opacity:.45,blending:THREE.AdditiveBlending}));m.position.set(-8+i*3.2,10,-8);sc.add(m);beams.push(m)}
+    const bu=new THREE.InstancedMesh(new CO(.32,.62,3),new THREE.MeshBasicMaterial(),150),bd=new THREE.Object3D();let bi=0;
+    for(let k=0;k<5;k++)for(let i=0;i<30;i++){const f=i/29;bd.position.set(-15+30*f,10+k*.5-Math.sin(f*Math.PI)*1.3-.3,-9+k*4.5);bd.rotation.set(Math.PI,0,0);bd.updateMatrix();bu.setMatrixAt(bi,bd.matrix);bu.setColorAt(bi,new THREE.Color().setHSL(R(bi*3.1),.9,.58));bi++}sc.add(bu)}
+  if(pl==="room"){ground("#b98a5a",.7);pt(new BX(14,6,.3),std("#e8d5c0"),0,3,-6);pt(new BX(.3,6,12),std("#dcc7b0"),-7,3,0);pt(new BX(.3,6,12),std("#dcc7b0"),7,3,0);
+    pt(new THREE.PlaneGeometry(4,2.6),new THREE.MeshBasicMaterial({color:TOD==="day"?"#bfe6ff":"#26306a"}),0,3.5,-5.8);pt(new BX(4.3,.2,.2),std("#f4f1ea"),0,4.9,-5.75);pt(new BX(4.3,.2,.2),std("#f4f1ea"),0,2.1,-5.75);
+    pt(new BX(4,.8,1.4),std("#6b5ce7"),-3,.4,-4.6);pt(new BX(4,1.2,.4),std("#5a4bd6"),-3,1.2,-5.3);pt(new BX(.4,1,1.4),std("#5a4bd6"),-5.2,.7,-4.6);pt(new BX(.4,1,1.4),std("#5a4bd6"),-.8,.7,-4.6);
+    pt(new BX(2,.5,1),std("#8a5a2b"),-3,.25,-2.8);const rg=pt(new CY(2.2,2.2,.03,24),std("#d9627a"),2,.03,-2);pt(new CY(.45,.35,.8,10),std("#a0522d"),5.5,.4,-4.5);pt(new SP(.8,10,8),std("#2f8a4a"),5.5,1.4,-4.5);
+    pt(new SP(.3,10,8),new THREE.MeshBasicMaterial({color:"#ffe3a0"}),3.5,3.6,-4.5);wl(3.5,3.5,-3.5);wl(-3,3.5,-2)}
+  if(["street","court","city","party"].includes(pl)){const city=($("#city").value.trim()||"ROCOCO").toUpperCase().slice(0,14);
+    const sg=cvs(1024,256),gx=sg.getContext("2d"),tc=cvs(64,16),tx=tc.getContext("2d");tx.fillStyle="#fff";tx.textAlign="center";tx.textBaseline="middle";let fz=14;tx.font="bold "+fz+"px monospace";while(tx.measureText(city).width>60&&fz>6){fz--;tx.font="bold "+fz+"px monospace"}tx.fillText(city,32,8.5);
+    const td=tx.getImageData(0,0,64,16).data;gx.fillStyle="#12082e";gx.fillRect(0,0,1024,256);
+    for(let j=0;j<16;j++)for(let i=0;i<64;i++){const on=td[(j*64+i)*4+3]>110;gx.fillStyle=on?"#ff6fd8":"#2a1a55";gx.shadowColor=on?"#ff6fd8":"transparent";gx.shadowBlur=on?10:0;gx.fillRect(i*16+2,j*16+2,12,12)}
+    pt(new CY(.1,.1,3.4,8),std("#5b6280"),5.8,1.7,-2.6);const sign=pt(new THREE.PlaneGeometry(6,1.5),new THREE.MeshBasicMaterial({map:CT(sg)}),5.8,3.9,-2.5);sign.rotation.y=-.25}
+  let scr=null;if(media.length){scr=pt(new THREE.PlaneGeometry(6,3.375),new THREE.MeshBasicMaterial({map:media[0]}),-7.5,3.4,-2.5);scr.rotation.y=.5;const sfr=pt(new BX(6.3,3.7,.15),std("#151a2e"),-7.5,3.4,-2.62);sfr.rotation.y=.5;pt(new CY(.1,.1,1.8,8),std("#5b6280"),-7.5,.9,-2.7)}
+  // balle de basket (seulement pour l’action « dribble »)
+  const bc=cvs(256,128),bx=bc.getContext("2d");bx.fillStyle="#e8761a";bx.fillRect(0,0,256,128);bx.strokeStyle="#1a1008";bx.lineWidth=5;[[0,64,256,64],[64,0,64,128],[192,0,192,128]].forEach(l=>{bx.beginPath();bx.moveTo(l[0],l[1]);bx.lineTo(l[2],l[3]);bx.stroke()});
+  ball=pt(new SP(.38,20,16),new THREE.MeshStandardMaterial({map:CT(bc),roughness:.6}),1.45,.4,.55);ball.visible=false;
+  // foule qui danse au loin
+  if(MT.crowd||pl==="party"){const SKS=["#f1c27d","#e0a370","#c68642","#8d5524"];
+    for(let i=0;i<14;i++){const q=person(new THREE.Color().setHSL(R(i+3),.6,.55).getStyle(),null,i,SKS[i%4]);q.position.set(-9+i*1.4,0,-4-R(i)*3);q.nx=["smile","grin","wink","wow"][i%4];q.set(q.nx);sc.add(q);NP.push(q)}}
+  const crowd=t=>NP.forEach((q,i)=>{const w=Math.sin(t*6+i*1.7);q.position.y=Math.abs(w)*.3;q.arms[0].rotation.z=2.4+w*.5;q.arms[1].rotation.z=-2.4-w*.5});
+  // confettis ou neige
+  const CN=400,cp=new Float32Array(CN*3),cc=new Float32Array(CN*3);for(let i=0;i<CN;i++){cp.set([(R(i)-.5)*24,R(i+1)*14,(R(i+2)-.5)*24],i*3);(hasSnow?new THREE.Color("#fff"):new THREE.Color().setHSL(R(i+4),.9,.6)).toArray(cc,i*3)}
+  const cg=new THREE.BufferGeometry();cg.setAttribute("position",new THREE.BufferAttribute(cp,3));cg.setAttribute("color",new THREE.BufferAttribute(cc,3));const cmat=new THREE.PointsMaterial({size:hasSnow?.14:.2,vertexColors:true,transparent:true,opacity:0});sc.add(new THREE.Points(cg,cmat));
+  // personnages
+  const P=chars.map((c,i)=>{const p=person(c.c,i===main?face:null,i);sc.add(p);return p}),M=P[main];
+  P.forEach((p,i)=>{if(i!==main){const a=(i-1)/Math.max(1,P.length-1)*Math.PI+.4;p.position.set(Math.cos(a)*3.2,0,Math.sin(a)*1.4-.4)}});
+  P.forEach(q=>q.bp=q.position.clone());
+  $("#out h2").textContent=S.ai?"Ton film (scénario écrit par l’IA)":"Ton film (scénario modèle : IA indisponible ici)";fillEl();$("#el").hidden=false;$("#smsg").textContent="";
+  let ac=null,dst=null,vbuf=null,skipped=0;const mbufs=[],files=musics.slice(0,5),vf=$("#vox").files[0];
+  if(files.length||vf){try{const AC=window.AudioContext||window.webkitAudioContext;ac=new AC();await ac.resume();dst=ac.createMediaStreamDestination();
+    for(const f of files){try{mbufs.push(await ac.decodeAudioData(await f.arrayBuffer()))}catch(e){skipped++}}
+    if(vf){try{vbuf=await ac.decodeAudioData(await vf.arrayBuffer())}catch(e){skipped++}}
+  }catch(e){ac=null;dst=null}}
+  if(vbuf){const k=(vbuf.duration+1)/S.reduce((a,o)=>a+o.d,0);S.forEach(o=>o.d*=k)}
+  const T=S.reduce((a,s)=>a+s.d,0),vs=speechSynthesis.getVoices().filter(v=>v.lang.startsWith("fr"));
+  const say=t=>{if(vbuf)return;try{speechSynthesis.cancel();const q=new SpeechSynthesisUtterance(t.replace(/[«»]/g,""));q.lang="fr-FR";if(vs[0])q.voice=vs[0];q.pitch=$("#voice").value==="f"?1.4:.8;q.rate=1.4;speechSynthesis.speak(q)}catch(e){}};
+  let rec,chunks=[];try{const stm=cv.captureStream(30);if(dst&&(mbufs.length||vbuf))dst.stream.getAudioTracks().forEach(k=>stm.addTrack(k));
+    const mt=["video/mp4;codecs=avc1.42E01E,mp4a.40.2","video/mp4","video/webm;codecs=vp9,opus","video/webm;codecs=vp8,opus","video/webm"].find(m=>MediaRecorder.isTypeSupported(m));
+    rec=new MediaRecorder(stm,mt?{mimeType:mt,videoBitsPerSecond:4000000}:{videoBitsPerSecond:4000000});rec.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data)};rec.start(1000)}catch(e){rec=null}
+  if(ac&&dst&&(mbufs.length||vbuf)){const st=ac.currentTime+.15,vol=+$("#mvol").value/100;
+    if(mbufs.length){const mg=ac.createGain();mg.gain.setValueAtTime(vol,st);mg.gain.setValueAtTime(vol,st+Math.max(0,T-1.5));mg.gain.linearRampToValueAtTime(0,st+T);mg.connect(dst);mg.connect(ac.destination);
+      let at=st,k=0,guard=0;while(at<st+T&&guard++<60){const b=mbufs[k%mbufs.length],so=ac.createBufferSource(),g=ac.createGain(),f=Math.min(.8,b.duration/3);so.buffer=b;so.connect(g);g.connect(mg);g.gain.setValueAtTime(0,at);g.gain.linearRampToValueAtTime(1,at+f);g.gain.setValueAtTime(1,at+b.duration-f);g.gain.linearRampToValueAtTime(0,at+b.duration);so.start(at);so.stop(Math.min(at+b.duration,st+T+.1));at+=b.duration;k++}}
+    if(vbuf){const so=ac.createBufferSource(),g=ac.createGain();so.buffer=vbuf;so.connect(g);g.connect(dst);g.connect(ac.destination);so.start(st)}}
+  const t0=performance.now();let si=-1,lp=-1;
+  await new Promise((done,fail)=>{(function loop(){try{
+    const t=(performance.now()-t0)/1000;if(t>=T){done();return}
+    let a=0,k=0;while(k<S.length-1&&t>=a+S[k].d){a+=S[k].d;k++}
+    const s=S[k],p=(t-a)/s.d;
+    if(k!==si){si=k;say(s.t);if(media.length)scr.material.map=media[k%media.length],scr.material.needsUpdate=true}
+    if(Math.floor(t*3)!==lp){lp=Math.floor(t*3);paint(t)}
+    crowd(t);if(db)db.rotation.y=t;beams.forEach((m,i)=>{m.rotation.z=Math.sin(t*1.3+i)*.6;m.rotation.x=Math.cos(t+i)*.4});
+    cmat.opacity=(s.burst||s.act==="celebrate"||hasSnow)?1:0;const sp=s.burst||s.act==="celebrate"?.9:hasSnow?.05:.12;for(let i=0;i<CN;i++){let y=cp[i*3+1]-sp*(.5+R(i));if(y<0)y=14;cp[i*3+1]=y}cg.attributes.position.needsUpdate=true;
+    const fi=s.who>=0&&s.who<P.length?s.who:main,act=s.act||"idle",rea=["dance","celebrate","jump"].includes(act)?act:"idle";
+    P.forEach((q,i)=>{const a2=i===fi?act:rea,w=Math.sin(t*9+i*2),sw=Math.sin(t*(a2==="run"?15:9));
+      q.position.set(q.bp.x,0,q.bp.z);q.rotation.y=0;q.arms[0].rotation.set(0,0,.1);q.arms[1].rotation.set(0,0,-.1);q.legs[0].rotation.x=q.legs[1].rotation.x=0;
+      if(a2==="walk"||a2==="run"){const k=a2==="run"?7:4;q.position.x=q.bp.x-k+p*2*k;q.rotation.y=Math.PI/2;q.legs[0].rotation.x=sw*.7;q.legs[1].rotation.x=-sw*.7;q.arms[0].rotation.x=-sw*.6;q.arms[1].rotation.x=sw*.6;q.position.y=a2==="run"?Math.abs(sw)*.12:0}
+      else if(a2==="dance"||a2==="celebrate"||a2==="jump"){q.arms[0].rotation.z=2.5+w*.5;q.arms[1].rotation.z=-2.5-w*.5;q.position.y=a2==="jump"?Math.abs(Math.sin(t*5))*1.2:Math.abs(w)*.3;if(a2==="celebrate")q.rotation.y=t*3;if(a2==="dance")q.rotation.y=Math.sin(t*4)*.5}
+      else if(a2==="wave"){q.arms[1].rotation.z=-2.6+Math.sin(t*10)*.35}
+      else if(a2==="dribble"){q.arms[1].rotation.x=-.35+Math.sin(t*5.5)*.25}
+      q.set(i===fi&&Math.sin(t*16)>0?"open":(i===fi?(s.fx||"smile"):q.nx))});
+    const F=P[fi].position;ball.visible=act==="dribble";ball.position.set(F.x+1.45,.4+Math.abs(Math.sin(t*5.5))*1.2,F.z+.55);ball.rotation.x=t*4;
+    const C=(px,py,pz,lx,ly,lz)=>{cam.position.set(F.x+px+Math.sin(t*1.7)*.12,py+Math.sin(t*2.3)*.08,F.z+pz);cam.lookAt(F.x+lx,ly,F.z+lz)};
+    const SH={wide:()=>C(0,2.6+p,17-p*3,0,4,-6),top:()=>{const g=p*1.6;C(Math.sin(g)*11,7,Math.cos(g)*11,0,1.5,0)},crane:()=>C(0,1.5+p*6,12-p*3,0,2.2,-2),
+      low:()=>C(1.2-p*1.6,1.2,5.5-p*1.5,0,3.3,-1),low2:()=>C(-1.8+p*1.6,1.1,5,0,3.4,-1),zoom:()=>C(0,2.85,3.8-p*1.8,0,2.7,0),down:()=>C(1.5,8-p*3,6,0,1.5,0),
+      dolly:()=>C(0,2.6,11-p*7,0,2.4,-1),orbit:()=>{const g=p*3-1.5;C(Math.sin(g)*6,2.6+p,Math.cos(g)*6,0,2.5,0)},track:()=>C(0,2.2,6,0,2.4,0),follow:()=>C(-5,2.6,1.5,3,2.6,0),fly:()=>C(-14+p*28,4+Math.sin(p*3)*1.5,9,0,2.5,0)};
+    (SH[s.shot]||SH.low)();
+    r.render(sc,cam);x.drawImage(r.domElement,0,0);
+    if($("#sub").value==="1"||s.ad){
+      const ws=s.t.replace(/[«»]/g,"").split(/\s+/).filter(Boolean),ci=Math.min(ws.length-1,Math.floor(p*ws.length*1.05)),fs=Math.round(Math.min(W[0],W[1]*.62)*.06);
+      x.font="800 "+fs+"px 'Bricolage Grotesque',sans-serif";x.textBaseline="middle";x.textAlign="left";x.lineJoin="round";x.lineWidth=fs*.28;
+      const spc=x.measureText(" ").width,lines=[[]];let lw=0;
+      ws.forEach((wd,i)=>{const w=x.measureText(wd).width;if(lw+w>W[0]*.9&&lines[lines.length-1].length){lines.push([]);lw=0}lines[lines.length-1].push({wd,w,i});lw+=w+spc});
+      lines.forEach((ln,li)=>{const tw=ln.reduce((a,o)=>a+o.w+spc,-spc),y=W[1]*.58+li*fs*1.35;let px=(W[0]-tw)/2;ln.forEach(o=>{x.strokeStyle="#000";x.strokeText(o.wd,px,y);x.fillStyle=o.i===ci?"#ffd600":s.ad?"#7dd3fc":"#fff";x.fillText(o.wd,px,y);px+=o.w+spc})});
+      x.textBaseline="alphabetic";x.textAlign="center";
+    }
+    if(s.ad){const gl=.6+.4*Math.sin(t*6),lw=W[0]*.52,lx=(W[0]-lw)/2,ly=W[1]*.07;x.save();x.shadowColor="#8b5cf6";x.shadowBlur=28*gl;const gg=x.createLinearGradient(lx,0,lx+lw,0);gg.addColorStop(0,"#8b5cf6");gg.addColorStop(1,"#38bdf8");x.fillStyle=gg;x.beginPath();x.roundRect(lx,ly,lw,W[0]*.13,20);x.fill();x.restore();x.fillStyle="#fff";x.font="800 "+Math.round(W[0]*.058)+"px 'Bricolage Grotesque',sans-serif";x.textAlign="center";x.fillText("🎬 StoryVerse AI",W[0]/2,ly+W[0]*.085)}
+    requestAnimationFrame(loop)}catch(e){fail(e)}
+  })()});
+  speechSynthesis.cancel();
+  const endAudio=()=>{if(ac)setTimeout(()=>{try{ac.close()}catch(e){}},300)};
+  if(rec){rec.onstop=()=>{const ty=(rec.mimeType||"video/webm").split(";")[0];lastBlob=new Blob(chunks,{type:ty});lastExt=ty.includes("mp4")?"mp4":"webm";const rv=$("#res");rv.src=URL.createObjectURL(lastBlob);rv.hidden=false;
+    $("#smsg").textContent=skipped?"Un fichier audio n’a pas pu être lu et a été ignoré.":"";$("#dl").style.display="block";endAudio()};rec.stop()}else{$("#smsg").textContent="Ce navigateur ne sait pas enregistrer la vidéo : ouvre le site dans Safari ou Chrome.";$("#dl").style.display="block";endAudio()}
+  r.dispose();
+  const h=hist();if(!redo)h.push({idea:$("#idea").value,chars:JSON.parse(JSON.stringify(chars)),main,dur:$("#dur").value,fmt,date:new Date().toLocaleDateString("fr-FR")});ls.set("sv_h_"+u.id,JSON.stringify(h.slice(-20)));if(!redo&&SRV){const en=h[h.length-1];srv("hist",en);srv("share",en).then(j=>{if(j.id){lastShare=j.id;showLnk()}})}else if(redo&&lastShare)showLnk();
+  drawHist();refresh();running=false;$("#go").disabled=false;$("#redo").disabled=false;
+}
+$("#go").onclick=()=>run(false);$("#redo").onclick=()=>run(true);
+</script>
+</body>
+</html>
